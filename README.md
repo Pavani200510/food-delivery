@@ -1,16 +1,21 @@
-# React + Vite
+# Food Delivery App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple food ordering app built with React. Users can add items to cart and see the total price update in real time.
 
-Currently, two official plugins are available:
+## Features
+- Display food menu with name and price
+- Add items to cart with one click
+- View cart items and total amount
+- State management using React useState hook
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend**: React, JavaScript, CSS
+- **Build Tool**: Vite
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation & Setup
+```bash
+git clone https://github.com/Pavani200510/food-delivery
+cd food-delivery
+npm install
+npm run dev
+app wil run on localhost:5173
